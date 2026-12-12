@@ -136,7 +136,7 @@ class PageSettings(private val a: MainActivity) : Page {
             if (i % 5 == 0) { row = LinearLayout(a); grid.addView(row, lp(MATCH, WRAP).apply { bottomMargin = a.dp(6) }) }
             val col = LinearLayout(a).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER; isFocusable = true; isClickable = true
                 setPadding(a.dp(5), a.dp(5), a.dp(5), a.dp(5))
-                background = if (i == a.prefs.theme) rounded(0, a.dp(16).toFloat(), t.accent, a.dp(2)) else stateBg(0, a.accent) }
+                background = if (i == a.prefs.theme) rounded(0, a.dp(16).toFloat(), t.accent, a.dp(2)) else a.stateBg(0, a.accent) }
             val chip = android.view.View(a).apply { background = android.graphics.drawable.GradientDrawable(
                 android.graphics.drawable.GradientDrawable.Orientation.TL_BR, intArrayOf(t.bgTop, t.bgBottom, t.accent, t.accent2)).apply { cornerRadius = a.dp(12).toFloat() } }
             col.addView(chip, lp(MATCH, a.dp(46)))

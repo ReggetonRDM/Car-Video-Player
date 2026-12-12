@@ -2,6 +2,9 @@
 Creador y propietario: RonnDu Corp. Cada actualización sube la versión (versionName/versionCode en app/build.gradle.kts)
 y añade una línea en Changelog.kt (se muestra en Ajustes > Acerca de).
 
+## 1.5.3 (versionCode 10)
+- Corrige el único error de compilación reportado por GitHub Actions: PageSettings.kt línea 139 (stateBg se llamaba sin el contexto).
+
 ## 1.5.2 (versionCode 9)
 - Corrige el fallo de GitHub Actions en el paso del SDK de Android (la acción setup-android ya no funciona con el runner actual): ahora se usa el SDK preinstalado y solo se aceptan las licencias.
 
