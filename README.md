@@ -1,4 +1,4 @@
-# Car Video Player — RonnDu Corp (v1.5.1)
+# Car Video Player — RonnDu Corp (v1.5.2)
 
 Nativo (Kotlin + Views, sin Compose) para arrancar rápido y pesar poco. Única librería de video: Media3 ExoPlayer.
 

@@ -22,8 +22,8 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Android SDK (acepta licencias)
-        uses: android-actions/setup-android@v3
+      - name: Aceptar licencias del Android SDK (el SDK ya viene en el runner)
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
 
       - name: Gradle 8.7
         uses: gradle/actions/setup-gradle@v4

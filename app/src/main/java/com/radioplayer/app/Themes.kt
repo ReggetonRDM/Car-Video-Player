@@ -30,6 +30,7 @@ object Themes {
 /** Historial de versiones: añade una entrada nueva en cada actualización. */
 object Changelog {
     val entries = listOf(
+        "1.5.2" to "Corrige la compilación en GitHub Actions (instalación del SDK de Android)",
         "1.5.1" to "Compilación automática en GitHub Actions (APK y AAB firmados) y guía de publicación",
         "1.5.0" to "Buscador con botón X y sin distinguir tildes · 11 temas nuevos \"color y negro\" · elegir videos por fila (lista, auto, 1 a 8) · atajos de orden (últimos añadidos/modificados, A-Z, tamaño) y orden natural sin tildes",
         "1.4.0" to "Orden por nombre, modificación, fecha de añadido, tamaño, último visto o carpeta (ascendente/descendente) en Biblioteca, Carpetas y Favoritos · Biblioteca con vista Todos o Por carpetas en cuadrícula",

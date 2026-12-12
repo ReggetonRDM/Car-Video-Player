@@ -10,8 +10,8 @@ android {
         applicationId = "com.radioplayer.app"
         minSdk = 21          // radios Android antiguas (5.0+)
         targetSdk = 29       // 29: acceso clásico a archivos y USB (con 30+ Android bloquea listar carpetas en radios)
-        versionCode = 8
-        versionName = "1.5.1"
+        versionCode = 9
+        versionName = "1.5.2"
     }
     // Firma: GitHub Actions entrega el keystore por variables de entorno (ver README).
     // Sin ellas (compilación local) se firma con la clave de depuración para poder instalar igual.

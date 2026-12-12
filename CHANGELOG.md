@@ -2,6 +2,9 @@
 Creador y propietario: RonnDu Corp. Cada actualización sube la versión (versionName/versionCode en app/build.gradle.kts)
 y añade una línea en Changelog.kt (se muestra en Ajustes > Acerca de).
 
+## 1.5.2 (versionCode 9)
+- Corrige el fallo de GitHub Actions en el paso del SDK de Android (la acción setup-android ya no funciona con el runner actual): ahora se usa el SDK preinstalado y solo se aceptan las licencias.
+
 ## 1.5.1 (versionCode 8)
 - GitHub Actions: compila APK y AAB firmados en cada subida (y en cada etiqueta vX.Y.Z crea un Release).
 - Workflow "Crear keystore de firma" para generar la clave una sola vez, sin instalar nada.
