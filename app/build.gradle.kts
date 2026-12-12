@@ -10,11 +10,26 @@ android {
         applicationId = "com.radioplayer.app"
         minSdk = 21          // radios Android antiguas (5.0+)
         targetSdk = 29       // 29: acceso clásico a archivos y USB (con 30+ Android bloquea listar carpetas en radios)
-        versionCode = 7
-        versionName = "1.5.0"
+        versionCode = 8
+        versionName = "1.5.1"
+    }
+    // Firma: GitHub Actions entrega el keystore por variables de entorno (ver README).
+    // Sin ellas (compilación local) se firma con la clave de depuración para poder instalar igual.
+    signingConfigs {
+        create("release") {
+            val ks = System.getenv("KEYSTORE_PATH")
+            if (ks != null && file(ks).exists()) {
+                storeFile = file(ks)
+                storePassword = System.getenv("KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("KEY_ALIAS")
+                keyPassword = System.getenv("KEY_PASSWORD")
+            }
+        }
     }
     buildTypes {
         release {
+            signingConfig = if (System.getenv("KEYSTORE_PATH") != null) signingConfigs.getByName("release")
+                            else signingConfigs.getByName("debug")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")

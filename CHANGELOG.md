@@ -2,6 +2,11 @@
 Creador y propietario: RonnDu Corp. Cada actualización sube la versión (versionName/versionCode en app/build.gradle.kts)
 y añade una línea en Changelog.kt (se muestra en Ajustes > Acerca de).
 
+## 1.5.1 (versionCode 8)
+- GitHub Actions: compila APK y AAB firmados en cada subida (y en cada etiqueta vX.Y.Z crea un Release).
+- Workflow "Crear keystore de firma" para generar la clave una sola vez, sin instalar nada.
+- Firma configurada por variables de entorno (sin claves dentro del código); .gitignore incluido.
+
 ## 1.5.0 (versionCode 7)
 - Buscador: botón X para borrar; ignora tildes, ñ y mayúsculas; varias palabras en cualquier orden.
 - Temas nuevos: Rojo, Azul, Amarillo, Verde, Naranja, Morado, Rosa, Cian, Dorado, Blanco y AMOLED, todos "color y negro" con degradado; selector en cuadrícula.
